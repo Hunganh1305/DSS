@@ -1,0 +1,3 @@
+duckduckgo-search
+scikit-learn
+numpy
