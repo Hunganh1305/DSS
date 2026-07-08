@@ -29,6 +29,9 @@ htmlcov/
 .DS_Store
 __MACOSX/
 
+# ── Claude Code workspace ─────────────────────────────────────────────────────
+team-workspace/
+
 # ── HuggingFace / torch model cache ──────────────────────────────────────────
 *.bin
 *.safetensors
