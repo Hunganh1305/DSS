@@ -1,6 +1,3 @@
-# ── Knowledge Base (generated — rebuild with bootstrap_kb.py + rebuild_kb.py) ──
-data/kb/knowledge_base.json
-
 # ── Python ────────────────────────────────────────────────────────────────────
 __pycache__/
 *.py[cod]
